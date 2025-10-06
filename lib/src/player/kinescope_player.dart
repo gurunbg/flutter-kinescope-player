@@ -57,10 +57,10 @@ class KinescopePlayer extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (kIsMobile) {
-      return KinescopePlayerDevice(controller: controller);
-    } else if (kIsWeb) {
+    if (kIsWeb) {
       return KinescopePlayerWeb(controller: controller);
+    } else if (kIsMobile) {
+      return KinescopePlayerDevice(controller: controller);
     } else {
       return const SizedBox.expand();
     }
